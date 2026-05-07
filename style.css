@@ -1,14 +1,11 @@
-
+@import url('https://fonts.googleapis.com/css2?family=Cookie&family=Fleur+De+Leah&family=Imperial+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cookie&family=Fleur+De+Leah&family=Imperial+Script&family=Spicy+Rice&display=swap');
 .logo{
 	margin: 0 auto;
 	display: block;
 }
 body{
-	.imperial-script-regular {
-  font-family: "Imperial Script", cursive;
-  font-weight: 400;
-  font-style: normal;
-}
+  font-family: "Spicy Rice", serif;
 }
 /* This is a comment */
 .home-photo{
@@ -24,7 +21,9 @@ body{
 	background-repeat: no-repeat;
 }
 header h1 {
-	font-size: 40px;
+	font-size: 50px;
+	padding-top: 3px;
+	font-family: "Cookie", cursive;
 	color: white;
 	text-shadow: 2px 2px 2px black;
 }
@@ -54,13 +53,13 @@ nav a{
   text-decoration: none;
 }
 nav a:link{
-  color: #b300b3;
-  }
+  color: black;
+}
 nav a:visited{
 	color: black;
 }
 nav a:visited{
-  color: yellowgreen;
+  color: #b300b3;
 }
 nav a:hover{
   color: #962a49;
@@ -70,7 +69,8 @@ nav a:active{
 }
 main{
 	background-repeat: no-repeat;
-	max-width: 1200px;
+	background-image: url(images/pastel-flurry-scan-2026.png);
+	max-width: 1000px;
 	margin: 20px auto;
 	padding: 10px;
 }
@@ -99,7 +99,7 @@ h1{
 	font-size: 4em;
 }
 .fa{
-	font-size: 2em;
+	font-size: 1em;
 	color: black;
 }
 .gallery .preview{
@@ -123,8 +123,8 @@ h1{
     padding: 1px;
     max-width: 100%;
     height: auto;
-    margin: 0 auto !important;
-    display: block !important;
+    margin: 0 auto;
+    display: block;
 }
 
 /* CSS for Tables */
